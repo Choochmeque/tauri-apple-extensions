@@ -20,7 +20,7 @@ importers:
         version: 16.1.0(rollup@4.68.8)
       '@rollup/plugin-typescript':
         specifier: ^12.3.0
-        version: 12.3.1(rollup@4.68.8)(tslib@2.9.1)(typescript@6.0.3)
+        version: 12.4.0(rollup@4.68.8)(tslib@2.9.1)(typescript@6.0.3)
       '@types/node':
         specifier: ^26.1.0
         version: 26.6.12
@@ -428,26 +428,17 @@ packages:
       rollup:
         optional: true
 
-  '@rollup/plugin-typescript@12.3.1':
-    resolution: {integrity: sha512-+dT5iMCxLNOCdaCGvGQpLhBpWdnKlPNMU/hvVLKgQgHuBlRFABi1Y6YxXg7ajqnsHRA53Tkdm3Vu1P+qn9HQ7Q==}
+  '@rollup/plugin-typescript@12.4.0':
+    resolution: {integrity: sha512-uoPHN8pMUiscraTNDqgGujU4UI5jmmhz9h1GLwJO0OasHBpYInFr0gann+lkCxnna15Ow2kKhxygkEThpJ1DRw==}
     engines: {node: '>=14.0.0'}
     peerDependencies:
-      rollup: ^2.14.0||^3.0.0||^4.0.0
+      rollup: ^2.14.0||^3.0.0||^4.0.0||^5.0.0
       tslib: '*'
       typescript: '>=3.7.0'
     peerDependenciesMeta:
       rollup:
         optional: true
       tslib:
-        optional: true
-
-  '@rollup/pluginutils@5.6.0':
-    resolution: {integrity: sha512-sHGIxCuydUbd2Rr3eg5TQqXSIA5Gi7esaC0T+v1Wr4n2jbJMXb9r133pRajV+5HM3dgr0bJIQQPO6ZxXabFTYQ==}
-    engines: {node: '>=14.0.0'}
-    peerDependencies:
-      rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
-    peerDependenciesMeta:
-      rollup:
         optional: true
 
   '@rollup/pluginutils@5.6.1':
@@ -1588,22 +1579,14 @@ snapshots:
     optionalDependencies:
       rollup: 4.68.8
 
-  '@rollup/plugin-typescript@12.3.1(rollup@4.68.8)(tslib@2.9.1)(typescript@6.0.3)':
+  '@rollup/plugin-typescript@12.4.0(rollup@4.68.8)(tslib@2.9.1)(typescript@6.0.3)':
     dependencies:
-      '@rollup/pluginutils': 5.6.0(rollup@4.68.8)
+      '@rollup/pluginutils': 5.6.1(rollup@4.68.8)
       resolve: 1.22.14
       typescript: 6.0.3
     optionalDependencies:
       rollup: 4.68.8
       tslib: 2.9.1
-
-  '@rollup/pluginutils@5.6.0(rollup@4.68.8)':
-    dependencies:
-      '@types/estree': 1.0.11
-      estree-walker: 2.0.2
-      picomatch: 4.0.7
-    optionalDependencies:
-      rollup: 4.68.8
 
   '@rollup/pluginutils@5.6.1(rollup@4.68.8)':
     dependencies:
